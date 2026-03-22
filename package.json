@@ -1,0 +1,25 @@
+{
+  "name": "express-middleware-assignment",
+  "version": "1.0.0",
+  "description": "Express.js middleware stack securing an energy API",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "keywords": [
+    "express",
+    "middleware",
+    "security"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "basic-auth": "^2.0.1",
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "express-rate-limit": "^7.4.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
